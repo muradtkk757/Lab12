@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h1>Advanced HTML Task 1: University Course Registration System</h1>
+<nav>
+<a href="#">Registration</a> |
+    <a href="#">Schedule</a> |
+    <a href="#">Transcript</a> |
+    <a href="#">Faculty</a>
+</nav>
+
+<h2>Course Registration Form</h2>
+
+<h4 style="display: inline;">Instructions:</h4>
+<span>Create a complete course registration system with nested forms, complex tables, and proper fieldsets.</span>
+
+
+<form>
+    <fieldset>
+        <legend>Student Information</legend>
+        <table border="0" cellpadding="5">
+            <tr>
+                <td><label for="sid">Student ID:</label></td>
+                <td><input type="text" id="sid"></td>
+                
+                <td><label for="fname">Full Name:</label></td>
+                <td><input type="text" id="fname"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td> 
+                <td><input type="email" id="email" required></td>
+                
+                <td><label for="phone">Phone:</label></td>
+                <td><input type="tel" id="phone" pattern="[0-9]+" title="Please enter numbers only" required></td>
+                
+            </tr>
+            <tr>
+                <td><label for="major">Major:</label></td>
+                <td>
+                    <select id="major" style="width: 100%;">
+                        <option value="">Select Major</option>
+                        <option value="cs">Computer Science</option>
+                        <option value="biz">Business</option>
+                    </select>
+                </td>
+                
+                <td><label for="year">Academic Year:</label></td>
+                <td>
+                    <select id="year" style="width: 100%;">
+                        <option value="freshman">Freshman</option>
+                        <option value="sophomore">Sophomore</option>
+                        <option value="junior">Junior</option>
+                        <option value="senior">Senior</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+</form>
+
+
+<fieldset>
+    <legend>Course Selection (Select up to 6 courses)</legend>
+    
+    <table border="1" cellpadding="10" style="border-collapse: collapse; width: 100%; text-align: left;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th>Select</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+                <th>Professor</th>
+                <th>Schedule</th>
+                <th>Prerequisites</th>
+                <th>Capacity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>CS101</td>
+                <td>Introduction to Programming</td>
+                <td>4</td>
+                <td>Dr. Smith</td>
+                <td>MWF 9:00-10:00</td>
+                <td>None</td>
+                <td>30/40</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>MS202</td>
+                <td>Data Structures</td>
+                <td>4</td>
+                <td>Dr. Johnson</td>
+                <td>TTh 11:00-12:30</td>
+                <td>CS101</td>
+                <td>25/30</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>MATH301</td>
+                <td>Calculus III</td>
+                <td>4</td>
+                <td>Dr. Williams</td>
+                <td>MWF 14:00-15:00</td>
+                <td>MATH201</td>
+                <td>28/35</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>PHY201</td>
+                <td>Physics II</td>
+                <td>4</td>
+                <td>Dr. Brown</td>
+                <td>TTh 9:30-11:00</td>
+                <td>PHY101</td>
+                <td>20/25</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ENG305</td>
+                <td>Technical Writing</td>
+                <td>3</td>
+                <td>Prof. Davis</td>
+                <td>MW 16:00-17:30</td>
+                <td>ENG101</td>
+                <td>15/20</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>CS403</td>
+                <td>Database Systems</td>
+                <td>4</td>
+                <td>Dr. Lee</td>
+                <td>MWF 10:00-11:00</td>
+                <td>CS202, MATH301</td>
+                <td>18/25</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>CS404</td>
+                <td>Operating Systems</td>
+                <td>4</td>
+                <td>Dr. Chen</td>
+                <td>TTh 16:00-17:30</td>
+                <td>CS202</td>
+                <td>30/30 (FULL)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="margin-top: 10px; border-top: 1px solid black; padding-top: 10px;">
+        <strong>Total Selected:</strong> 
+        <button type="button">Calculate total credits selected</button>
+    </div>
+</fieldset>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
