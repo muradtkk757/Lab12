@@ -4,16 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=
     , initial-scale=1.0">
-    <title>Document</title>
+    <title>University Course Registration System</title>
 </head>
 <body>
 
-<h1>Advanced HTML Task 1: University Course Registration System</h1>
+<h2>Advanced HTML Task 1: University Course Registration System</h2>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        nav { background-color: #f4f4f4; padding: 10px; border: 1px solid #ddd; }
+
+    </style>
 <nav>
-<a href="#">Registration</a> |
-    <a href="#">Schedule</a> |
-    <a href="#">Transcript</a> |
-    <a href="#">Faculty</a>
+    <a href="index.html">Registration (Home)</a> | 
+    <a href="schedule.html">Schedule</a> | 
+    <a href="transcript.html">Transcript</a> | 
+    <a href="faculty.html">Faculty</a>
+</nav>
 </nav>
 
 <h2>Course Registration Form</h2>
@@ -341,20 +347,23 @@
 </p>
 <input type="checkbox" id="disability" name="disability" value="yes">
 <label for="disability">Disability Services Required</label>
+<br>
 <input type="checkbox" id="disability" name="disability" value="yes">
 <label for="disability">Disability Services Required</label>
-
+<br>
 <input type="checkbox" id="disability" name="disability" value="yes">
 <label for="disability">Disability Services Support</label>
-
-
+<br>
+<br>
+<label for="notes">Additional Notes/Requests</label>
+<br>
+<textarea name="notes" id="notes"></textarea>
 </fieldset>
 
+<br>
+<input type = "submit" value ="Submit Registration">
+<input type="reset"  value="Clear Form">
 
-
-
-</body>
-</html>
 
 
 
